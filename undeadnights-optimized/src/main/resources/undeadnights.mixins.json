@@ -1,0 +1,24 @@
+{
+  "required": true,
+  "minVersion": "0.7",
+  "package": "net.petemc.undeadnights.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "CreeperThrowMixin",
+    "DaylightStealthAndSunMixin",
+    "LivingEntityMixin",
+    "MobEntityMixin",
+    "PlayerEntityBedSleepingMessageMixin",
+    "PlayerEntityMixin",
+    "PlayerSweepAndBloodMixin",
+    "ServerEntityManagerMixin",
+    "ServerPlayerEntityMixin",
+    "ServerWorldMixin",
+    "SkeletonNoBowMixin",
+    "ZombieConversionMixin",
+    "ZombieEntityMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

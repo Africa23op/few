@@ -1,0 +1,18 @@
+{
+  "anvil_cost": 999,
+  "description": {
+    "translate": "enchantment.minecraft.sweeping_edge"
+  },
+  "max_cost": {
+    "base": 999,
+    "per_level_above_first": 0
+  },
+  "max_level": 1,
+  "min_cost": {
+    "base": 999,
+    "per_level_above_first": 0
+  },
+  "slots": [],
+  "supported_items": [],
+  "weight": 1
+}
